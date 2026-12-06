@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">短剧自动翻页</string>
+    <string name="accessibility_service_label">短剧自动翻页助手</string>
+    <string name="accessibility_service_description">用于识别短剧广告倒计时结束提示（如「上滑继续观看短剧」「上滑继续观看剧集」），并模拟真人手指自然上滑翻页。关闭应用后不会后台常驻。</string>
+</resources>
